@@ -1,6 +1,6 @@
 # Beeper patches for Morphe
 
-Patches for the [Beeper](https://play.google.com/store/apps/details?id=com.beeper.android) Android app (`com.beeper.android`), for use with [Morphe](https://morphe.software).
+Patches for the [Beeper](https://play.google.com/store/apps/details?id=com.beeper.android) (`com.beeper.android`) and [BeReal](https://play.google.com/store/apps/details?id=com.bereal.ft) (`com.bereal.ft`) Android apps, for use with [Morphe](https://morphe.software).
 
 ## How to use these patches
 
